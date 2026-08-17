@@ -1,0 +1,6 @@
+# Virtual Environment
+myenv/
+
+# Python cache (these hidden folders are automatically generated when you run your script)
+__pycache__/
+*.pyc
